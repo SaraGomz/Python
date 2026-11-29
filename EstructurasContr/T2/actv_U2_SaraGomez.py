@@ -313,7 +313,7 @@ def main_U2_11():
             else:
                 print("Negra")
 
-# main_U2_11()
+main_U2_11()
 ######### Fin U2.11. Color de una casilla de ajedrez
 
 
